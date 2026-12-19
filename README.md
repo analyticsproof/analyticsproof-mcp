@@ -1,4 +1,6 @@
 # AnalyticsProof MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-analyticsproof-analyticsproof-mcp-b4a4d6c3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-analyticsproof-analyticsproof-mcp-b4a4d6c3)
+
 
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.analyticsproof%2Fanalyticsproof-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=analyticsproof)
 [![Auth](https://img.shields.io/badge/auth-OAuth_2.1_%7C_API_key-informational)](#endpoint-and-auth)
